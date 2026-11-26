@@ -1,0 +1,185 @@
+:root {
+  --elysian-green: #183d2b;
+  --elysian-green-dark: #0b2419;
+  --elysian-sage: #8a9b78;
+  --elysian-cream: #f7f5ef;
+  --elysian-charcoal: #242820;
+  --elysian-gold: #b99a5b;
+  --elysian-line: rgba(24, 61, 43, .14);
+}
+
+.elysian-page {
+  background: var(--elysian-cream);
+  color: var(--elysian-charcoal);
+  overflow: hidden;
+}
+
+.elysian-page a { transition: .25s ease; }
+.elysian-container { width: min(1180px, calc(100% - 40px)); margin: auto; }
+.elysian-section { padding: 92px 0; }
+.elysian-section-warm { background: #eeeadf; }
+.elysian-section-dark { background: var(--elysian-green); color: #fff; }
+.elysian-section-dark h2, .elysian-section-dark h3 { color: #fff; }
+.elysian-kicker { color: var(--elysian-gold); text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; font-weight: 700; margin-bottom: 10px; }
+.elysian-section h2 { font-family: var(--font-display, Georgia, serif); font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.02; margin-bottom: 16px; }
+.elysian-section-heading { display: flex; justify-content: space-between; gap: 40px; align-items: end; margin-bottom: 38px; }
+.elysian-section-heading > p { max-width: 430px; color: #687066; }
+
+.elysian-nav {
+  position: absolute; z-index: 10; inset: 0 0 auto;
+  width: min(1240px, calc(100% - 40px)); margin: 0 auto;
+  height: 78px; display: flex; align-items: center; gap: 30px;
+  color: #fff;
+}
+.elysian-brand { display: flex; align-items: center; gap: 9px; margin-right: auto; }
+.elysian-brand-mark { width: 35px; height: 35px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; color: var(--elysian-gold); }
+.elysian-brand strong, .elysian-brand small { display:block; }
+.elysian-brand strong { font-family: var(--font-display, Georgia, serif); font-size: 1.2rem; }
+.elysian-brand small { opacity: .75; font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; }
+.elysian-nav-links { display: flex; gap: 23px; font-size: .78rem; }
+.elysian-nav-links a:hover { color: #e2c985; }
+.elysian-nav-whatsapp { background: rgba(185,154,91,.9); color: #fff; padding: 11px 17px; border-radius: 999px; font-size: .75rem; }
+.elysian-menu { display: none; color: #fff; font-size: 1.6rem; }
+
+.elysian-hero { position: relative; min-height: 720px; display:flex; align-items:center; color:#fff; isolation:isolate; }
+.elysian-hero-media {
+  position:absolute; inset:0; z-index:-2;
+  background: url("/images/elysian/hero.jpg") center/cover no-repeat, linear-gradient(115deg,#173b29,#78906f);
+}
+.elysian-hero-overlay { position:absolute; inset:0; z-index:-1; background: linear-gradient(90deg,rgba(5,22,13,.85),rgba(5,22,13,.28) 65%,rgba(5,22,13,.12)); }
+.elysian-hero-content { padding-top: 75px; }
+.elysian-eyebrow { font-size:.85rem; margin-bottom:18px; }
+.elysian-hero h1 { color:#fff; font-family:var(--font-display, Georgia, serif); font-size:clamp(3.3rem,7vw,6.6rem); line-height:.88; letter-spacing:-.04em; margin-bottom:20px; }
+.elysian-hero-tagline { font-family:var(--font-display, Georgia, serif); color:#e4ca87; font-style:italic; font-size:clamp(1.3rem,2.5vw,2rem); margin-bottom:14px; }
+.elysian-hero-copy { max-width:520px; color:rgba(255,255,255,.82); }
+.elysian-actions { display:flex; gap:12px; margin-top:28px; }
+.elysian-button { display:inline-flex; justify-content:center; align-items:center; padding:13px 21px; border-radius:999px; font-size:.82rem; font-weight:700; }
+.elysian-button-gold { background:var(--elysian-gold); color:#fff; }
+.elysian-button-gold:hover { transform:translateY(-2px); background:#a4874e; }
+.elysian-button-outline { border:1px solid rgba(255,255,255,.7); color:#fff; }
+.elysian-button-green { background:var(--elysian-green); color:#fff; margin-top:22px; }
+.elysian-scroll { position:absolute; bottom:25px; left:50%; color:#fff; font-size:1.4rem; }
+
+.elysian-about-grid, .elysian-greenhouse, .elysian-location { display:grid; grid-template-columns: 1fr 1.2fr; gap: 50px; align-items:center; }
+.elysian-photo, .elysian-greenhouse-image, .elysian-cottage-image, .elysian-train-image { min-height:370px; border-radius:18px; background:center/cover no-repeat; }
+.elysian-farm-photo { background-image:url("/images/elysian/farmland.jpg"); }
+.elysian-about-copy > p:not(.elysian-kicker) { color:#61685f; }
+.elysian-about-panels { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid var(--elysian-line); margin-top:28px; }
+.elysian-about-panels article { padding:25px 20px 0 0; }
+.elysian-about-panels article + article { border-left:1px solid var(--elysian-line); padding-left:25px; }
+.elysian-about-panels span { color:var(--elysian-green); font-size:1.3rem; }
+.elysian-about-panels h3 { font-size:1rem; margin:9px 0; }
+.elysian-about-panels p { font-size:.82rem; color:#6a7069; }
+.elysian-values { margin-top:34px; background:#dfe7d5; border-radius:8px; padding:12px 18px; display:flex; gap:20px; font-size:.76rem; }
+.elysian-values span { color:#576152; }
+
+.elysian-card-grid { display:grid; gap:20px; }
+.elysian-three { grid-template-columns:repeat(3,1fr); }
+.elysian-four { grid-template-columns:repeat(4,1fr); }
+.elysian-offer-card, .elysian-cottage-card { background:#fff; border:1px solid var(--elysian-line); border-radius:16px; overflow:hidden; box-shadow:0 12px 35px rgba(16,37,24,.07); }
+.elysian-card-image { height:170px; background:center/cover no-repeat; }
+.elysian-card-body { padding:22px; }
+.elysian-card-label { color:var(--elysian-green); font-weight:800; font-size:1.2rem; }
+.elysian-card-body strong, .elysian-cottage-card strong { display:block; color:var(--elysian-gold); font-family:var(--font-display,Georgia,serif); font-size:1.35rem; margin:5px 0 8px; }
+.elysian-card-body > p:last-of-type { color:#70766e; font-size:.85rem; min-height:42px; }
+.elysian-enquire { display:inline-flex; color:var(--elysian-green); border:1px solid var(--elysian-line); padding:9px 14px; border-radius:999px; font-size:.75rem; font-weight:700; margin-top:14px; }
+.elysian-enquire:hover { background:var(--elysian-green); color:#fff; }
+
+.elysian-greenhouse { background:#e3eadb; border-radius:20px; overflow:hidden; }
+.elysian-greenhouse-image { background-image:url("/images/elysian/greenhouse.jpg"); min-height:460px; border-radius:0; }
+.elysian-greenhouse-copy { padding:45px; }
+.elysian-greenhouse-copy h2 { font-size:clamp(2.1rem,4vw,3.4rem); color:var(--elysian-green); }
+.elysian-greenhouse-copy h2 small { font:400 .9rem var(--font-body, sans-serif); color:#657062; }
+.elysian-check-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px 18px; margin-top:22px; font-size:.78rem; color:#52604e; }
+.elysian-check-grid span::first-letter { color:var(--elysian-green); }
+
+.elysian-development-card { background:#fff; border-radius:15px; overflow:hidden; box-shadow:0 10px 30px rgba(16,37,24,.06); }
+.elysian-development-image { height:170px; background:center/cover no-repeat; }
+.elysian-development-card > div:last-child { padding:18px; }
+.elysian-development-card h3 { font-size:1.15rem; }
+.elysian-development-card strong { color:var(--elysian-gold); font-size:.9rem; }
+.elysian-development-card p { font-size:.76rem; color:#70766e; margin-top:8px; min-height:50px; }
+.elysian-disclaimer { text-align:center; color:#777d74; font-size:.72rem; margin-top:20px; }
+
+.elysian-cottage-intro { display:grid; grid-template-columns:1.1fr 1fr; gap:45px; align-items:center; }
+.elysian-cottage-image { background-image:url("/images/elysian/cottage.jpg"); min-height:360px; }
+.elysian-cottage-pricing { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:40px; }
+.elysian-cottage-card > div:last-child { padding:20px; }
+.elysian-cottage-card p { color:#6e756c; font-size:.78rem; }
+.elysian-inline-link { display:inline-block; margin-top:24px; color:var(--elysian-green); font-weight:700; }
+
+.elysian-benefit-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:rgba(255,255,255,.15); }
+.elysian-benefit-grid article { padding:30px; background:var(--elysian-green); }
+.elysian-benefit-number { color:var(--elysian-gold); font-size:.75rem; }
+.elysian-benefit-grid h3 { margin:18px 0 8px; font-size:1.15rem; }
+.elysian-benefit-grid p { color:rgba(255,255,255,.68); font-size:.8rem; }
+
+.elysian-payment { display:grid; grid-template-columns:1fr 1fr; gap:60px; padding:50px; border:1px solid var(--elysian-line); border-radius:20px; background:#fff; }
+.elysian-payment p { color:#687067; margin-bottom:15px; }
+.elysian-muted { font-size:.8rem; }
+
+.elysian-amenities { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+.elysian-amenities div { min-height:90px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:8px; background:#fff; border-radius:12px; padding:12px; border:1px solid var(--elysian-line); }
+.elysian-amenities span { color:var(--elysian-gold); }
+.elysian-amenities strong { font-size:.72rem; }
+
+.elysian-train-image { background-image:url("/images/elysian/location.jpg"); }
+.elysian-location-lead { color:#666d64; }
+.elysian-landmarks { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:25px 0; }
+.elysian-landmarks span { font-size:.8rem; color:#4e5a4e; }
+.elysian-estimate { color:#7c8279; font-size:.72rem; border-top:1px solid var(--elysian-line); padding-top:15px; }
+
+.elysian-enquiry-section { background:#e9e5da; }
+.elysian-form { max-width:900px; background:#fff; padding:35px; border-radius:18px; border:1px solid var(--elysian-line); }
+.elysian-form label { display:grid; gap:7px; font-size:.75rem; font-weight:700; color:#555e55; margin-bottom:18px; }
+.elysian-form input, .elysian-form select, .elysian-form textarea { width:100%; border:1px solid #d9ddd4; border-radius:8px; padding:12px; background:#fbfbf8; outline:none; }
+.elysian-form input:focus, .elysian-form select:focus, .elysian-form textarea:focus { border-color:var(--elysian-green); }
+.elysian-form-row { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.elysian-form-success { background:#e0ecdf; color:var(--elysian-green); padding:10px 13px; border-radius:8px; margin-bottom:18px; font-size:.8rem; }
+
+.elysian-contact { background:var(--elysian-green-dark); color:#fff; padding:80px 0; }
+.elysian-contact .elysian-container { display:flex; justify-content:space-between; align-items:center; gap:40px; }
+.elysian-contact h2 { color:#fff; font-family:var(--font-display,Georgia,serif); font-size:clamp(2.2rem,5vw,4.6rem); max-width:760px; line-height:.98; }
+.elysian-contact p { color:rgba(255,255,255,.7); max-width:620px; }
+.elysian-contact-details { display:flex; gap:22px; margin-top:25px; font-size:.8rem; color:#e0d3ac; }
+
+.elysian-footer { background:#071b12; color:#fff; padding:55px 0 20px; }
+.elysian-footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:40px; }
+.elysian-footer-brand { font-family:var(--font-display,Georgia,serif); font-size:1.5rem; }
+.elysian-footer-brand span { display:block; font:400 .68rem var(--font-body,sans-serif); opacity:.65; text-transform:uppercase; letter-spacing:.1em; }
+.elysian-footer p, .elysian-footer a { color:rgba(255,255,255,.65); font-size:.76rem; }
+.elysian-footer nav { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.elysian-footer-contact { display:grid; gap:10px; }
+.elysian-footer-bottom { width:min(1180px,calc(100% - 40px)); margin:35px auto 0; border-top:1px solid rgba(255,255,255,.12); padding-top:18px; display:flex; justify-content:space-between; font-size:.68rem; color:rgba(255,255,255,.5); }
+
+@media (max-width: 900px) {
+  .elysian-nav-links { display:none; position:absolute; top:70px; left:0; right:0; background:#10291d; padding:20px; flex-direction:column; border-radius:12px; }
+  .elysian-nav-links.is-open { display:flex; }
+  .elysian-nav-whatsapp { display:none; }
+  .elysian-menu { display:block; }
+  .elysian-three, .elysian-four, .elysian-cottage-pricing { grid-template-columns:repeat(2,1fr); }
+  .elysian-about-grid, .elysian-greenhouse, .elysian-cottage-intro, .elysian-location, .elysian-payment { grid-template-columns:1fr; }
+  .elysian-amenities { grid-template-columns:repeat(3,1fr); }
+  .elysian-contact .elysian-container { align-items:flex-start; flex-direction:column; }
+}
+
+@media (max-width: 600px) {
+  .elysian-container { width:min(100% - 28px,1180px); }
+  .elysian-section { padding:65px 0; }
+  .elysian-hero { min-height:680px; }
+  .elysian-hero h1 { font-size:3.6rem; }
+  .elysian-section-heading, .elysian-values { display:block; }
+  .elysian-section-heading > p { margin-top:15px; }
+  .elysian-three, .elysian-four, .elysian-cottage-pricing, .elysian-benefit-grid { grid-template-columns:1fr; }
+  .elysian-about-panels { grid-template-columns:1fr; }
+  .elysian-about-panels article + article { border-left:0; border-top:1px solid var(--elysian-line); padding-left:0; margin-top:18px; padding-top:20px; }
+  .elysian-values span { display:block; margin-top:8px; }
+  .elysian-greenhouse-copy { padding:28px 22px; }
+  .elysian-check-grid { grid-template-columns:1fr 1fr; }
+  .elysian-amenities { grid-template-columns:repeat(2,1fr); }
+  .elysian-form { padding:22px; }
+  .elysian-form-row { grid-template-columns:1fr; gap:0; }
+  .elysian-contact-details { flex-direction:column; }
+  .elysian-footer-grid { grid-template-columns:1fr; }
+  .elysian-footer-bottom { flex-direction:column; gap:10px; }
+}

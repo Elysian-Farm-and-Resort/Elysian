@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Work_Sans } from "next/font/google";
-// import Navbar from "@/components/Navbar";
-// import Footer from "@/components/Footer";
 import "./globals.css";
 
 // ---------------------------------------------------------------------------
@@ -137,7 +135,6 @@ export default function RootLayout({
         />
       </head>
       <body>
-        {/* <Navbar /> */}
         <main>
           {children}
         </main>
